@@ -11,6 +11,7 @@ I'm a University of Kentucky student interested in using data, simulation, and t
 An end-to-end probabilistic sports forecasting system that uses historical play-by-play data to estimate team-level drive outcome probabilities, simulate games at scale, and produce fair win probabilities and American odds.
 
 **Status:** Active development and validation
+
 **Current focus:** NFL moneyline forecasting
 
 **Model development includes:**

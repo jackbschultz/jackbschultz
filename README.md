@@ -1,53 +1,28 @@
 # Jack Schultz
 
-**Business Analytics | Probabilistic Sports Forecasting | AI Infrastructure & Automation**
+**Founder, Schultz Business Intelligence · Business Analytics @ University of Kentucky · Lexington, KY**
 
-I'm a University of Kentucky student interested in using data, simulation, and technology to solve real-world problems in sports and business.
+I run [Schultz Business Intelligence](https://business.schultzintelligence.com/), helping small and medium businesses find where work gets stuck and fix it with websites, automation, dashboards, and practical process changes.
 
-## Featured Projects
+## What I build
 
-### Monte Carlo Sports Forecasting and Probability Calibration System
+- **Business websites:** fast, mobile-first sites with working lead forms, built in Next.js and TypeScript and hosted on Vercel. The client owns their domain, code, and accounts.
+- **Automation & AI workflows:** inquiry routing, review reply drafts, data entry cleanup, and after-hours call handling
+- **Dashboards & reporting:** GA4, Looker Studio, Power BI, and Excel reporting owners actually check
 
-An end-to-end probabilistic sports forecasting system that uses historical play-by-play data to estimate team-level drive outcome probabilities, simulate games at scale, and produce fair win probabilities and American odds.
+## Featured project
 
-**Status:** Active development and validation
+### Monte Carlo Sports Forecasting & Probability Calibration
+An end-to-end NFL forecasting system: drive-level probabilities from play-by-play data, Monte Carlo game simulation, leakage-safe calibration, backtesting, and live tracking against sportsbook closing lines (Brier score, log loss, calibration error).
+→ [monte-carlo-sports-forecasting](https://github.com/jackbschultz/monte-carlo-sports-forecasting)
 
-**Current focus:** NFL moneyline forecasting
+## Tools
 
-**Model development includes:**
-- Drive-level probability estimation from historical play-by-play data
-- Monte Carlo game simulation
-- Leakage-safe probability calibration
-- Historical backtesting
-- Champion/challenger model versioning
-- Live prediction tracking against sportsbook closing lines and actual outcomes
-- Evaluation using Brier score, log loss, calibration error, accuracy, and score/margin error
-
-### AI Infrastructure & Automation
-
-Designing and administering on-premise AI infrastructure for private, GPU-accelerated AI workloads and business automation.
-
-**Current stack includes:**
-- Ubuntu Linux
-- Docker
-- Ollama
-- Open WebUI
-- Tailscale
-- NVIDIA GPU acceleration
-- Local large language models
-- Secure remote access
-- Workflow and data automation
-
-## Tools & Technologies
-
-**Data & Modeling:** Python, Pandas, NumPy, Monte Carlo Simulation, Predictive Modeling, Probability Calibration, Backtesting
-
+**Web:** Next.js, TypeScript, Tailwind CSS, Vercel, GitHub  
+**Data:** Python, Pandas, NumPy, Monte Carlo simulation, predictive modeling  
+**Analytics:** Google Analytics 4 (certified), Power BI, Excel  
 **Infrastructure:** Linux, Docker, Ollama, Open WebUI, Tailscale
 
-**Analytics & Visualization:** Power BI, Excel
+## Contact
 
-## Current Focus
-
-- Building and validating probabilistic sports forecasting systems
-- Expanding sports analytics projects beyond NFL moneylines
-- Developing private AI infrastructure and automation workflows
+jack@schultzintelligence.com · [business.schultzintelligence.com](https://business.schultzintelligence.com/)
